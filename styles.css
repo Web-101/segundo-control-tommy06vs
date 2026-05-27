@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    background-color: azure;
+    font-family: "Epilogue", sans-serif;
+}
+
+/* *******ENCABEZADO*****  */
+.barra-navegacion {
+    padding: 0px 32px;
+}
+.conteiner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+}
+.icono-titulo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    gap: 10px;
+    cursor: pointer;
+}
+.icono-titulo img {
+    width: 25px;
+    height: 25px;
+}
+.icono-titulo a {
+    text-decoration: none;
+    color: black;
+    list-style: none;
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+}
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* *******MAIN****** */
+#app {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 25px 160px;
+}
+
+h1, h2, span, p, h3 {
+    font-family: "Epilogue", sans-serif;
+}
+p {
+    font-size: 16px;
+    line-height: 23px;
+}
+.bienvenida {
+    height: 480px;
+    position: relative;
+}
+.imagen-bienvenida {
+    justify-content: center;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 8px;
+    position: absolute;
+    z-index: 0;
+}
+.texto-bienvenida {
+    position: absolute;
+    z-index: 1;
+    left: 225px;
+    bottom: 20px;
+    margin: 0px;
+    color: #ffffff;
+}
+.texto-bienvenida h2 {
+    font-size: 48px;
+    line-height: 64px;
+    margin: 0px;
+}
+.texto-bienvenida p {
+    line-height: 23px;
+    margin: auto;
+}
+
+.articulos-destacados, .nuestra-historia, .contacta {
+    margin: 25px auto;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.items {
+    height: 335px;
+}
+
+.items-colum {
+    display: flex;
+    gap: 12px;
+}
+.items-colum h3 {
+    margin-top: 14px !important;
+}
+.items-colum h3, .items-colum p {
+    font-size: 16px;
+    margin: 5px 0px;
+}
+.items-colum p {
+    color: #8A7581;
+    font-size: 14px;
+}
+.latte, .croissant, .iced-coffee {
+    width: 249.33px;
+    height: 249px;
+}
+
+
+/* ******FOOTER**** */
+.pie-pagina {
+    max-width: 960px;
+    margin: 0px auto;
+    padding: 0px 160px;
+    text-align: center;
+    flex-direction: row;
+    gap: 20px;
+    color: #8A7561;
+    font-size: 16px;
+    
+}
+.privacidad-servicio {
+    display: flex;
+    justify-content: space-between;
+}
+
+.icono-enlaces {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
